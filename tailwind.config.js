@@ -13,8 +13,13 @@ export default {
 
     theme: {
         extend: {
-            fontFamily: {
-                sans: ['Figtree', ...defaultTheme.fontFamily.sans],
+           fontFamily: {
+            sans: ['Outfit', ...defaultTheme.fontFamily.sans],
+            display: ['Bricolage Grotesque', 'sans-serif'],
+        },
+
+            colors: {
+                'azul-oscuro-logiui': 'rgb(7, 19, 38)',
             },
         },
     },

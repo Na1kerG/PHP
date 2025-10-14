@@ -13,9 +13,9 @@ return new class extends Migration
     {
         Schema::create('estanterias', function (Blueprint $table) {
         $table->id();
-        $table->integer('numero_estanteria'); // Corregido de 'interger' a 'integer'
+        $table->integer('numero_estanteria');
         $table->string('lado_estanteria', 1);
-        $table->integer('nivel_estanteria');    // Corregido de 'interger' a 'integer'
+        $table->integer('nivel_estanteria');
         $table->timestamps();
     });
     }
